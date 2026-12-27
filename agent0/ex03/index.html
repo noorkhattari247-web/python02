@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>**Title:** When Python Meets AI: Striking the Right Balance Between Guidance and Independent Thinking</p>
+            <br>
+            <p>**Introduction**</p>
+            <p>Learning Python can feel like stepping into a maze of syntax, logic, and abstract concepts. For one newcomer, the journey was amplified by the simultaneous discovery of artificial‑intelligence tools that promise instant answers. The experiment quickly revealed a crucial question: how much can AI shoulder the learning load before it eclipses the learner’s own problem‑solving muscles?</p>
+            <br>
+            <p>**Body**</p>
+            <p>The learner began with the basics—variables, loops, and functions—while turning to AI‑driven assistants for quick clarifications on error messages and algorithmic patterns. Those tools acted as a real‑time reference library, turning moments of frustration into teachable instances and allowing the student to keep momentum in a subject that often stalls novices. Yet, each AI suggestion required verification, forcing the learner to read documentation and test code snippets manually.</p>
+            <br>
+            <p>As confidence grew, the reliance on AI shifted from “what does this line do?” to “how can I optimize this algorithm?” The learner discovered that AI could generate alternative solutions, expose hidden edge cases, and even suggest libraries that would have been obscure otherwise. However, the abundance of ready‑made answers also introduced a temptation to copy code without fully grasping the underlying logic. To counter this, the learner instituted a personal rule: any AI‑generated snippet must be rewritten from scratch before it was accepted as a solution.</p>
+            <br>
+            <p>That disciplined approach turned AI from a crutch into a catalyst for deeper inquiry. By dissecting the AI’s output, the learner identified gaps in knowledge, prompting targeted research and practice exercises. The iterative cycle—AI suggestion → personal reconstruction → testing → reflection—reinforced core programming concepts and cultivated a habit of critical evaluation, rather than passive consumption.</p>
+            <br>
+            <p>The experience underscored a broader lesson for anyone navigating the intersection of emerging tech and self‑education: AI excels at surfacing information quickly, but true mastery emerges only when the learner actively engages with that information. Striking the right balance means treating AI as a collaborative partner, not a substitute for the mental rigor that programming demands.</p>
+            <br>
+            <p>**Closing**</p>
+            <p>Reflecting on the process, the learner summed it up succinctly: “AI can help me understand difficult topics, but I still need to practice, think critically, and solve problems independently.”</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>**Title: “Python, AI, and the Art of Pretending to Learn on My Own”**</p>
+            <br>
+            <p>*Introduction*</p>
+            <p>In a daring experiment that combined the thrill of a new programming language with the comforting glow of artificial intelligence, I set out to teach myself Python. The journey proved to be a delicate exercise in pretending that I wasn’t simply asking a chatbot for the answers.</p>
+            <br>
+            <p>*Body*</p>
+            <p>The first week was dominated by the classic rites of initiation: installing an interpreter, staring at “Hello, World!” and wondering why my code refused to run without a hint from a generative model. I soon discovered that AI tools could translate vague mental images of loops into syntactically correct statements faster than my own brain could muster a variable name.</p>
+            <br>
+            <p>Encouraged by this efficiency, I began to rely on the AI for more than just boilerplate. When confronted with a particularly stubborn recursion problem, I asked the assistant for a step‑by‑step explanation. The result was a perfectly articulated solution that I could copy‑paste, then pretend to have derived after a brief moment of “reflection.”</p>
+            <br>
+            <p>Balancing the convenience of an ever‑present digital tutor with the need to actually understand the material turned into a tightrope walk over a canyon of complacency. I found myself oscillating between genuine attempts at problem solving and the temptation to let the AI finish the rest of the exercise for me. The experience underscored a simple truth: AI is an excellent learning assistant, but it does not magically endow the user with independent thought.</p>
+            <br>
+            <p>*Closing*</p>
+            <p>Reflecting on the episode, I offered a succinct assessment: “AI can help me understand difficult topics, but I still need to practice, think critically, and solve problems independently.”</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>
